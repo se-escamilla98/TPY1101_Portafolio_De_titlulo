@@ -1,0 +1,43 @@
+# Copia y pega esto en el archivo .gitignore
+$gitignoreContent = @"
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MongoDB Atlas (NUNCA subir credenciales reales)
+config/credentials.json
+
+# Tests coverage
+coverage/
+
+# Docker (opcional, si no quieres subir imágenes)
+*.tar
+.docker/
+
+# Documentation temp files
+*.tmp
+~$*.docx
+"@
+
+$gitignoreContent | Out-File -FilePath ".gitignore" -Encoding utf8
